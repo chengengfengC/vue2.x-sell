@@ -1,3 +1,5 @@
+
+
 # sell
 
 > my first vue project
@@ -13,6 +15,9 @@ npm run dev
 
 # build for production with minification
 npm run build
+
+# lint code
+npm run lint
 
 # run unit tests
 npm run unit
